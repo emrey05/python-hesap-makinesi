@@ -2,7 +2,10 @@ def topla():
     return sayi1 + sayi2
 def cikar():
     return sayi1 - sayi2
-
+def carp():
+    return sayi1 * sayi2
+def bolme():
+    return sayi1 / sayi2
 sayi1= int(input("İlk sayıyı giriniz: "))
 sayi2= int(input("İkinci sayıyı giriniz: "))
 while True:
@@ -12,6 +15,12 @@ while True:
         break
     elif islem == "-":
         print("İşlem sonucu: "+str(cikar()))
+        break
+    elif islem == "*":
+        print("İşlem sonucu: "+str(carp()))
+        break
+    elif islem =="/":
+        print("İşlem sonucu: "+str(bolme()))
         break
     else:
         print("Lütfen geçerli işlem giriniz!")
