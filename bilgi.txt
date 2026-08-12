@@ -1,0 +1,16 @@
+Oluşturulan branch adı:carpma-bolme
+Yapılan değişiklik:yalnızca toplama çıkarmalı hesap makinesine çarpma ve bölme fonksiyonları eklendi
+Commit mesajı:commit 452dfef936c98284f8b097293a43e1fad459c9d5 (HEAD -> master, carpma-bolme)
+Author: emre yabanoglu <emrey05@gmail.com>
+Date:   Tue Aug 11 21:42:42 2026 +0300
+
+    çarpma ve bölme özellikleri eklendi
+
+commit 39fccf99efc8f27cc0ad4f17fd489c795f388cae
+Author: emre yabanoglu <emrey05@gmail.com>
+Date:   Tue Aug 11 21:41:19 2026 +0300
+
+    toplamalı ve çıkarmalı hesap makinesi oluşturuldu
+git branch çıktısı:
+  carpma-bolme
+* master
