@@ -1,0 +1,13 @@
+Ad Soyad:Emre Yabanoğlu
+GitHub repo linki: https://github.com/emrey05/python-hesap-makinesi
+README var mı: evet
+Commit sayısı: 8
+Projede hangi Python konuları var:\- Değişkenler
+
+\- Koşullu durumlar
+
+\- Operatörler
+
+\- Fonksiyonlar
+
+Zorlandığım kısım:İlk push esnasında repoyu açarken readme olduğundan dolayı hata verdi o hatayı çözmek için git pull origin master --allow-unrelated-histories terminale yazdım.
