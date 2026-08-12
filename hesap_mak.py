@@ -1,3 +1,8 @@
+# Proje: Hesap makinesi
+# Amaç: Kullanıcının sayılarla çok basit hesaplamalar yapmasını sağlamak
+# Geliştirici: Emre Yabanoğlu
+
+
 def topla():
     return sayi1 + sayi2
 def cikar():
